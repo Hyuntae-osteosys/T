@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✨ 민제짱의 신나는 마법의 구구단 ✨</title>
+
+  <!-- Jua Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Canvas Confetti Library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+  <div id="app" class="app-container">
+    <!-- Home Section -->
+    <section id="home-sec" class="section">
+      <h1 class="title">✨ 민제짱의 신나는 마법의<br />구구단 ✨</h1>
+      <div class="mascot">🐰</div>
+      <div class="menu-buttons">
+        <button id="btn-go-learn" class="btn btn-blue">📖 구구단 보며 연습하기</button>
+        <button id="btn-go-quiz" class="btn btn-orange">🎮 구구단 퀴즈 대결!</button>
+      </div>
+    </section>
+
+    <!-- Learn Section -->
+    <section id="learn-sec" class="section hidden">
+      <div class="header-nav">
+        <button class="btn-back">⬅️ 뒤로가기</button>
+        <h2>보며 연습하기</h2>
+      </div>
+
+      <div class="dan-selector" id="dan-selector">
+        <!-- 2~9 Buttons -->
+      </div>
+
+      <div class="learn-board">
+        <h3 id="learn-title">2단</h3>
+        <div id="learn-list" class="learn-list"></div>
+      </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz-sec" class="section hidden">
+      <div class="header-nav">
+        <button class="btn-back">⬅️ 도망가기</button>
+        <h2>두근두근 퀴즈</h2>
+      </div>
+
+      <div class="score-board">
+        ✨ 모은 별: <span id="star-count">0</span> 개
+      </div>
+
+      <div class="quiz-question">
+        <span id="quiz-text">2 x 3 = ?</span>
+      </div>
+
+      <div class="quiz-options" id="quiz-options">
+        <!-- 4 Options -->
+      </div>
+      <div id="quiz-feedback" class="feedback-text"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
